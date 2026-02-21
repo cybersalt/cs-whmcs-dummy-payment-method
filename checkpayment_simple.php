@@ -1,6 +1,9 @@
 <?php
 /**
  * WHMCS Check Payment Gateway Module - Simple Version
+ *
+ * @copyright Copyright (c) 2026 Cybersalt
+ * @license https://www.gnu.org/licenses/gpl-3.0.html GPL-3.0
  */
 
 if (!defined("WHMCS")) {

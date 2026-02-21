@@ -5,8 +5,8 @@
  * This is a dummy payment gateway for tracking check payments.
  * It doesn't process payments automatically - it's for manual tracking only.
  *
- * @copyright Copyright (c) WHMCS Limited 2005-2026
- * @license https://www.whmcs.com/license/ WHMCS Eula
+ * @copyright Copyright (c) 2026 Cybersalt
+ * @license https://www.gnu.org/licenses/gpl-3.0.html GPL-3.0
  */
 
 if (!defined("WHMCS")) {
